@@ -1,6 +1,6 @@
 ## Team Motto
 
-**Team motto: TBD**
+**Team motto: Time is Gold**
 
 # Student Records Manager
 
