@@ -1,6 +1,6 @@
-// Member 2 - Create feature
-
 // Used by Create AND Update: puts the form back to "add" mode.
+// Clears the inputs and the hidden student id, resets the button
+// text to "Add Student", and hides the Cancel button.
 function resetForm() {
     document.getElementById("student-form").reset();
     document.getElementById("student-id").value = "";
