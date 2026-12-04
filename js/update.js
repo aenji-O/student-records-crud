@@ -16,18 +16,26 @@ function startEdit(id) {
 }
 
 async function updateStudent(id, data) {
-    const result = await apiRequest('update.php', 'PUT', {
-        id: Number(id),
-        name: data.name,
-        course: data.course,
-        year_level: Number(data.year_level)
-    });
+    try {
+        const result = await apiRequest('update.php', 'POST', {
+            id: Number(id),
+            name: data.name,
+            course: data.course,
+            year_level: Number(data.year_level)
+        });
 
-    if (result.success) {
-        resetForm();
-        renderTable();
-    } else {
-        alert(result.message || 'Update failed');
+        if (result && result.success) {
+            resetForm();
+            await renderTable();
+            return true;
+        }
+
+        alert((result && result.message) || 'Update failed');
+        return false;
+    } catch (error) {
+        console.error('Error updating student:', error);
+        alert('Could not connect to the server while updating the student.');
+        return false;
     }
 }
 
