@@ -1,6 +1,6 @@
 ## Team Motto
 
-**Team motto: Time is Gold**
+**Team motto: TBD**
 
 # Student Records Manager
 
@@ -51,6 +51,9 @@
 6. Scroll down and click **Import** or **Go**.
 7. Wait for the import to finish.
 8. Check if the `student_records` database and `students` table have been created.
+9. To load the sample records, import `database/seed.sql` using the same steps.
+
+Docker runs `seed.sql` automatically only when it initializes a new MySQL data volume. If the volume already existed, import `seed.sql` through phpMyAdmin to add the sample records.
 
 ## 5. How to Run the Application
 
@@ -63,4 +66,4 @@
 4. Open your browser.
 5. Visit `http://localhost:8080/`.
 6. The Student Records Manager should now appear.
-7. You can use the application to add, view, update, and delete student records.
+7. You can use the application to add, view, update, and delete student records.s
