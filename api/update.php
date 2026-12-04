@@ -2,8 +2,8 @@
 // Member 4: Update feature
 require_once '../config/db.php';
 
-// Only allow PUT method
-if ($_SERVER['REQUEST_METHOD'] !== 'PUT') {
+// POST is used because some Apache setups block PUT requests.
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     respond(['success' => false, 'message' => 'Method not allowed'], 405);
 }
 
