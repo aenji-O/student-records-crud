@@ -1,3 +1,7 @@
+## Team Motto
+
+**Team motto: TBD**
+
 # Student Records Manager
 
 ## 1. Project Title
