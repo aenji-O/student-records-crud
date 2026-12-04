@@ -93,3 +93,5 @@ document.addEventListener("DOMContentLoaded", () => {
     await addStudent(data);
   });
 });
+
+// End of create feature
