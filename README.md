@@ -1,3 +1,7 @@
+## Team Motto
+
+**Team motto: What you believe is what you become**
+
 # Student Records Manager
 
 ## 1. Project Title
